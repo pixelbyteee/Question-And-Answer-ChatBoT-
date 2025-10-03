@@ -36,8 +36,9 @@ A beautifully designed, highly configurable Q&A chatbot built with **Streamlit**
 ## 📸 Screenshots
 
 <div align="center">
-  <img src="C:\Users\shukl\OneDrive\Desktop\GenAIComplete\Q&A Chatbot Project\image.png" alt="Chatbot Interface" width="80%"/>
-  <p><em>Modern, responsive chatbot interface with real-time parameter controls</em></p>
+   <!-- Place your screenshot at assets/chatbot_screenshot.png -->
+   <img src="assets/Screenshot 2025-10-01 010710.png" alt="Chatbot Interface" width="80%"/>
+   <p><em>Modern, responsive chatbot interface with real-time parameter controls</em></p>
 </div>
 
 ## 🚀 Getting Started
